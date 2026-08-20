@@ -1,0 +1,392 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #3b0215;
+    text-align: center;
+    font-family: 'Helvetica', sans-serif;
+    margin: 0;
+    padding: 15px 15px 0;
+    color: #ffffff;
+}
+
+/* ============================= */
+/* CABEÇALHO */
+/* ============================= */
+
+header {
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 65px;
+    margin: 0 0 5px 0;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.subtitulo {
+    color: #ffffff;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+
+/* ============================= */
+/* ÁREA DOS CARROS */
+/* ============================= */
+
+main {
+    min-height: 400px;
+}
+
+.fotos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.fotos img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+
+    transition: transform 0.3s ease;
+}
+
+.fotos img:hover {
+    transform: scale(1.03);
+}
+
+
+/* ============================= */
+/* NOME DO CARRO */
+/* ============================= */
+
+#nomeCarro {
+    color: #ffffff;
+    font-size: 32px;
+    margin-top: 15px;
+    margin-bottom: 2px;
+    font-weight: 700;
+}
+
+
+/* ============================= */
+/* PREÇO */
+/* ============================= */
+
+#preco {
+    color: #ffffff;
+    font-size: 16px;
+    margin-top: 0;
+    font-weight: 500;
+}
+
+
+/* ============================= */
+/* BOTÃO SAIBA MAIS */
+/* ============================= */
+
+.saibaMais {
+    background-color: #ffffff;
+    color: #3b0215;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 9px 20px;
+    margin-top: 8px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.saibaMais:hover {
+    transform: scale(1.05);
+}
+
+
+/* ============================= */
+/* CAIXA DE INFORMAÇÕES */
+/* ============================= */
+
+.informacoes {
+    display: none;
+    width: 300px;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #3b0215;
+    font-size: 14px;
+    text-align: left;
+    line-height: 1.6;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+/* ============================= */
+/* BOTÕES DAS SETAS */
+/* ============================= */
+
+.botoes {
+    margin-top: 15px;
+}
+
+.botoes button {
+    background-color: #ffffff;
+    color: #570420;
+    border: none;
+    border-radius: 8px;
+    font-size: 22px;
+    padding: 7px 15px;
+    margin: 4px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.botoes button:hover {
+    transform: scale(1.05);
+}
+
+
+/* ============================= */
+/* RODAPÉ */
+/* ============================= */
+
+.rodape {
+    width: 100%;
+    margin-top: 70px;
+    padding: 45px 25px 15px;
+
+    background-color: #25010d;
+
+    border-top: 2px solid #ffffff;
+}
+
+
+/* CONTEÚDO DO RODAPÉ */
+
+.rodape-conteudo {
+    max-width: 1100px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 0.8fr 1fr;
+    gap: 40px;
+
+    text-align: left;
+}
+
+
+/* LOGO DO RODAPÉ */
+
+.rodape-logo h2 {
+    margin: 0 0 10px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+.rodape-logo p {
+    margin: 0;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* COLUNAS */
+
+.rodape-coluna h3 {
+    margin: 0 0 15px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.rodape-coluna p {
+    margin: 7px 0;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* LINKS */
+
+.rodape-coluna a {
+    display: block;
+
+    width: fit-content;
+
+    margin-bottom: 9px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.rodape-coluna a:hover {
+    transform: translateX(5px);
+    text-decoration: underline;
+}
+
+
+/* LINHA FINAL */
+
+.rodape-final {
+    max-width: 1100px;
+
+    margin: 35px auto 0;
+
+    padding-top: 18px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+
+    text-align: center;
+}
+
+.rodape-final p {
+    margin: 5px 0;
+
+    font-size: 12px;
+
+    opacity: 0.8;
+}
+
+
+/* ============================= */
+/* CELULAR */
+/* ============================= */
+
+@media (max-width: 800px) {
+
+    .rodape-conteudo {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 15px 0;
+    }
+
+
+    /* CABEÇALHO */
+
+    h1 {
+        font-size: 45px;
+        letter-spacing: 2px;
+    }
+
+    .subtitulo {
+        font-size: 15px;
+    }
+
+
+    /* FOTO */
+
+    .fotos img {
+        width: 300px;
+        height: 200px;
+    }
+
+
+    /* NOME */
+
+    #nomeCarro {
+        font-size: 26px;
+    }
+
+
+    /* PREÇO */
+
+    #preco {
+        font-size: 15px;
+    }
+
+
+    /* INFORMAÇÕES */
+
+    .informacoes {
+        width: 300px;
+    }
+
+
+    /* RODAPÉ */
+
+    .rodape {
+        margin-top: 50px;
+        padding: 35px 20px 15px;
+    }
+
+    .rodape-conteudo {
+        grid-template-columns: 1fr;
+        gap: 25px;
+
+        text-align: center;
+    }
+
+    .rodape-coluna a {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .rodape-logo h2 {
+        font-size: 25px;
+    }
+
+    .rodape-logo p {
+        font-size: 12px;
+    }
+
+    .rodape-coluna h3 {
+        font-size: 16px;
+    }
+
+    .rodape-coluna p,
+    .rodape-coluna a {
+        font-size: 13px;
+    }
+
+    .rodape-final {
+        margin-top: 25px;
+    }
+
+    .rodape-final p {
+        font-size: 11px;
+    }
+
+}

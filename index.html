@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MANI TCAR'S</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header>
+        <h1>MANI TCAR'S</h1>
+
+        <p class="subtitulo">
+            AQUI VC ENCONTRA O QUE VOCÊ SONHA...
+        </p>
+    </header>
+
+
+    <!-- ÁREA DOS CARROS -->
+
+    <main>
+
+        <div class="fotos">
+
+            <img
+                id="imagem"
+                src="./imagem/IMG_2008.webp"
+                alt="Jeep Compass 2026"
+            >
+
+            <h2 id="nomeCarro">
+                Jeep Compass 2026
+            </h2>
+
+            <p id="preco">
+                A partir de R$ 174.990
+            </p>
+
+            <!-- BOTÃO SAIBA MAIS -->
+
+            <button
+                type="button"
+                class="saibaMais"
+                onclick="saibaMais()">
+                SAIBA MAIS
+            </button>
+
+            <!-- INFORMAÇÕES DO CARRO -->
+
+            <div
+                id="informacoes"
+                class="informacoes">
+            </div>
+
+        </div>
+
+
+        <!-- BOTÕES DAS SETAS -->
+
+        <div class="botoes">
+
+            <button
+                type="button"
+                onclick="anterior()"
+                aria-label="Carro anterior">
+                ⬅️
+            </button>
+
+            <button
+                type="button"
+                onclick="proxima()"
+                aria-label="Próximo carro">
+                ➡️
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        <div class="rodape-conteudo">
+
+            <!-- NOME -->
+
+            <div class="rodape-logo">
+                <h2>MANI TCAR'S</h2>
+
+                <p>
+                    AQUI VC ENCONTRA O QUE VOCÊ SONHA...
+                </p>
+            </div>
+
+
+            <!-- SOBRE -->
+
+            <div class="rodape-coluna">
+
+                <h3>Sobre nós</h3>
+
+                <p>
+                    A MANI TCAR'S é um projeto desenvolvido
+                    para apresentar diferentes modelos de
+                    carros de forma simples, moderna e
+                    organizada.
+                </p>
+
+            </div>
+
+
+            <!-- NAVEGAÇÃO -->
+
+            <div class="rodape-coluna">
+
+                <h3>Navegação</h3>
+
+                <a href="#">
+                    Início
+                </a>
+
+                <a href="#carros">
+                    Carros
+                </a>
+
+                <a href="#informacoes">
+                    Informações
+                </a>
+
+            </div>
+
+
+            <!-- PROJETO -->
+
+            <div class="rodape-coluna">
+
+                <h3>Nosso projeto</h3>
+
+                <p>
+                    Projeto desenvolvido por:
+                </p>
+
+                <p>
+                    Mariana • Samirys • Camila • Renan
+                </p>
+
+                <p>
+                    Turma 3B
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- LINHA FINAL -->
+
+        <div class="rodape-final">
+
+            <p>
+                © 2026 MANI TCAR'S — Todos os direitos reservados.
+            </p>
+
+            <p>
+                Projeto acadêmico desenvolvido pela turma 3B.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
